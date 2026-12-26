@@ -1,0 +1,38 @@
+name: check
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build all 21 pure-Std modules and compare 201 axiom records
+        run: |
+          bash src/lean.sh /tmp/lean-ci
+          cmp logs/axioms.txt /tmp/lean-ci/axioms.txt
+  compute:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify tables, families, and dual/primal incidence checks
+        run: |
+          python3 -B src/report.py --check
+          python3 -B src/families.py --check
+          python3 -B src/geometry.py
+      - name: Compile plantri and C++17 census solver cleanly
+        run: |
+          gcc -O3 src/plantri/plantri.c -o /tmp/plantri
+          g++ -O3 -std=c++17 -Wall -Wextra src/census.cpp -o /tmp/census
+  checksums:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sha256sum -c SHA256SUMS.txt

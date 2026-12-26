@@ -1,0 +1,994 @@
+{
+  "retrieval_date": "2026-12-26",
+  "note": "Metadata snapshot. Searches overlap. A hit is not a novelty judgment. No third-party manuscripts included.",
+  "queries": {
+    "oa0": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%20number%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 27,
+      "results": [
+        {
+          "title": "A Linear-Time Algorithm for Computing the Complete Forcing Number and the Clar Number of Catacondensed Hexagonal Systems",
+          "doi": null,
+          "publication_year": 2015
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed hexagonal systems",
+          "doi": "https://doi.org/10.1007/s10878-013-9624-x",
+          "publication_year": 2013
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems II",
+          "doi": "https://doi.org/10.1007/s10910-022-01330-1",
+          "publication_year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of multiple hexagonal chains",
+          "doi": "https://doi.org/10.2298/fil2601321h",
+          "publication_year": 2026
+        },
+        {
+          "title": "Complete forcing numbers of the Rook’s graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.031",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of primitive coronoids",
+          "doi": "https://doi.org/10.1007/s10878-015-9881-y",
+          "publication_year": 2015
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems",
+          "doi": "https://doi.org/10.1007/s10910-021-01261-3",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of rectangular polynominoes",
+          "doi": "https://doi.org/10.32817/ams.1.1.7",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.26493/1855-3974.2706.3c8",
+          "publication_year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of (4,6)-fullerenes",
+          "doi": "https://doi.org/10.1016/j.dam.2024.07.001",
+          "publication_year": 2024
+        },
+        {
+          "title": "Bounds on the complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.030",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "https://doi.org/10.1080/10406638.2021.1996404",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "https://doi.org/10.6084/m9.figshare.16923131",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete Forcing Numbers of Polyphenyl Systems",
+          "doi": "https://doi.org/10.22052/ijmc.2016.11868",
+          "publication_year": 2016
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed phenylene systems",
+          "doi": "https://doi.org/10.2298/fil2324309w",
+          "publication_year": 2023
+        },
+        {
+          "title": "Forcing, anti-forcing, global forcing and complete forcing on perfect matchings of graphs — A survey",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.022",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete Forcing Numbers of Spiro Hexagonal Systems",
+          "doi": "https://doi.org/10.1080/10406638.2019.1600560",
+          "publication_year": 2019
+        },
+        {
+          "title": "Complete forcing numbers of complete and almost-complete multipartite graphs",
+          "doi": "https://doi.org/10.1007/s10878-023-01078-7",
+          "publication_year": 2023
+        },
+        {
+          "title": "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes",
+          "doi": "https://doi.org/10.5281/zenodo.24807284",
+          "publication_year": 2026
+        },
+        {
+          "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+          "doi": "https://doi.org/10.48550/arxiv.2612.13418",
+          "publication_year": 2026
+        },
+        {
+          "title": "ZZ Polynomials of Regular m-tier Benzenoid Strips as Extended Strict Order Polynomials of Associated Posets Part 2. Guide to Practical Computation",
+          "doi": "https://doi.org/10.46793/match.88-1.109l",
+          "publication_year": 2022
+        },
+        {
+          "title": "ZZ of regular m-tier benzenoid strips as extended strict order polynomials of associated posets part 1. Proof of equivalence",
+          "doi": "https://doi.org/10.46793/match.87-3.585l",
+          "publication_year": 2021
+        },
+        {
+          "title": "A comparison of strength training, self‐management, and the combination for early osteoarthritis of the knee",
+          "doi": "https://doi.org/10.1002/acr.20013",
+          "publication_year": 2009
+        },
+        {
+          "title": "Computing the forcing spectrum of outerplanar graphs in polynomial time",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.063",
+          "publication_year": 2025
+        },
+        {
+          "title": "Zhang–Zhang Polynomials of Multiple Zigzag Chains Revisited: A Connection with the John–Sachs Theorem",
+          "doi": "https://doi.org/10.3390/molecules26092524",
+          "publication_year": 2021
+        },
+        {
+          "title": "Faculty Opinions recommendation of A comparison of strength training, self-management, and the combination for early osteoarthritis of the knee.",
+          "doi": "https://doi.org/10.3410/f.3192956.2881054",
+          "publication_year": 2010
+        },
+        {
+          "title": "Capability and Intention: An Analysis of the Modernization of the PLA.",
+          "doi": null,
+          "publication_year": 1996
+        }
+      ]
+    },
+    "oa1": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%20sets%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 23,
+      "results": [
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "https://doi.org/10.1080/10406638.2021.1996404",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of complete and almost-complete multipartite graphs",
+          "doi": "https://doi.org/10.1007/s10878-023-01078-7",
+          "publication_year": 2023
+        },
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "https://doi.org/10.6084/m9.figshare.16923131",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed hexagonal systems",
+          "doi": "https://doi.org/10.1007/s10878-013-9624-x",
+          "publication_year": 2013
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed phenylene systems",
+          "doi": "https://doi.org/10.2298/fil2324309w",
+          "publication_year": 2023
+        },
+        {
+          "title": "Complete forcing numbers of the Rook’s graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.031",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of (4,6)-fullerenes",
+          "doi": "https://doi.org/10.1016/j.dam.2024.07.001",
+          "publication_year": 2024
+        },
+        {
+          "title": "Bounds on the complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.030",
+          "publication_year": 2025
+        },
+        {
+          "title": "A Linear-Time Algorithm for Computing the Complete Forcing Number and the Clar Number of Catacondensed Hexagonal Systems",
+          "doi": null,
+          "publication_year": 2015
+        },
+        {
+          "title": "Complete forcing numbers of rectangular polynominoes",
+          "doi": "https://doi.org/10.32817/ams.1.1.7",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of primitive coronoids",
+          "doi": "https://doi.org/10.1007/s10878-015-9881-y",
+          "publication_year": 2015
+        },
+        {
+          "title": "Complete Forcing Numbers of Spiro Hexagonal Systems",
+          "doi": "https://doi.org/10.1080/10406638.2019.1600560",
+          "publication_year": 2019
+        },
+        {
+          "title": "Complete Forcing Numbers of Polyphenyl Systems",
+          "doi": "https://doi.org/10.22052/ijmc.2016.11868",
+          "publication_year": 2016
+        },
+        {
+          "title": "Complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.26493/1855-3974.2706.3c8",
+          "publication_year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems II",
+          "doi": "https://doi.org/10.1007/s10910-022-01330-1",
+          "publication_year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems",
+          "doi": "https://doi.org/10.1007/s10910-021-01261-3",
+          "publication_year": 2021
+        },
+        {
+          "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+          "doi": "https://doi.org/10.48550/arxiv.2612.13418",
+          "publication_year": 2026
+        },
+        {
+          "title": "Autoepistemic logic",
+          "doi": "https://doi.org/10.1145/116825.116836",
+          "publication_year": 1991
+        },
+        {
+          "title": "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes",
+          "doi": "https://doi.org/10.5281/zenodo.24807284",
+          "publication_year": 2026
+        },
+        {
+          "title": "Emulating atmosphere-ocean and carbon cycle models with a simpler model, MAGICC6 – Part 2: Applications",
+          "doi": "https://doi.org/10.5194/acp-11-1457-2011",
+          "publication_year": 2011
+        },
+        {
+          "title": "iAPF: an improved artificial potential field framework for asymmetric dual-arm manipulation with real-time inter-arm collision avoidance",
+          "doi": "https://doi.org/10.3389/frobt.2025.1604506",
+          "publication_year": 2025
+        },
+        {
+          "title": "Emulating the forced response of climate models with generative machine learning",
+          "doi": "https://doi.org/10.1088/3049-4753/aeac2f",
+          "publication_year": 2026
+        },
+        {
+          "title": "Modelling Photoinduced Events in Solvated Bio-Cromophores by Hybrid QM/MM Approaches",
+          "doi": "https://doi.org/10.6092/unibo/amsdottorato/7628",
+          "publication_year": 2016
+        }
+      ]
+    },
+    "oa2": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22edge-disjoint%20frames%22%20%22conformal%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 2,
+      "results": [
+        {
+          "title": "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes",
+          "doi": "https://doi.org/10.5281/zenodo.24807284",
+          "publication_year": 2026
+        },
+        {
+          "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+          "doi": "https://doi.org/10.48550/arxiv.2612.13418",
+          "publication_year": 2026
+        }
+      ]
+    },
+    "oa3": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%22%20%22Barnette%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 1,
+      "results": [
+        {
+          "title": "Computing the forcing spectrum of outerplanar graphs in polynomial time",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.063",
+          "publication_year": 2025
+        }
+      ]
+    },
+    "oa4": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%22%20%22cubic%20bipartite%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 0,
+      "results": []
+    },
+    "oa5": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%22%20%22ladder%20graphs%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 0,
+      "results": []
+    },
+    "oa6": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%22%20%22polyhedral%20graphs%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 0,
+      "results": []
+    },
+    "cf": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22complete%20forcing%22%20%22perfect%20matching%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 41,
+      "results": [
+        {
+          "title": "Forcing, anti-forcing, global forcing and complete forcing on perfect matchings of graphs — A survey",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.022",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed hexagonal systems",
+          "doi": "https://doi.org/10.1007/s10878-013-9624-x",
+          "publication_year": 2013
+        },
+        {
+          "title": "Complete forcing numbers of primitive coronoids",
+          "doi": "https://doi.org/10.1007/s10878-015-9881-y",
+          "publication_year": 2015
+        },
+        {
+          "title": "Complete Forcing Numbers of Spiro Hexagonal Systems",
+          "doi": "https://doi.org/10.1080/10406638.2019.1600560",
+          "publication_year": 2019
+        },
+        {
+          "title": "Complete forcing numbers of rectangular polynominoes",
+          "doi": "https://doi.org/10.32817/ams.1.1.7",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete Forcing Numbers of Polyphenyl Systems",
+          "doi": "https://doi.org/10.22052/ijmc.2016.11868",
+          "publication_year": 2016
+        },
+        {
+          "title": "Complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.26493/1855-3974.2706.3c8",
+          "publication_year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of the Rook’s graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.031",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of (4,6)-fullerenes",
+          "doi": "https://doi.org/10.1016/j.dam.2024.07.001",
+          "publication_year": 2024
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems",
+          "doi": "https://doi.org/10.1007/s10910-021-01261-3",
+          "publication_year": 2021
+        },
+        {
+          "title": "Bounds on the complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.030",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "https://doi.org/10.1080/10406638.2021.1996404",
+          "publication_year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of complete and almost-complete multipartite graphs",
+          "doi": "https://doi.org/10.1007/s10878-023-01078-7",
+          "publication_year": 2023
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed phenylene systems",
+          "doi": "https://doi.org/10.2298/fil2324309w",
+          "publication_year": 2023
+        },
+        {
+          "title": "Complete forcing numbers of multiple hexagonal chains",
+          "doi": "https://doi.org/10.2298/fil2601321h",
+          "publication_year": 2026
+        },
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "https://doi.org/10.6084/m9.figshare.16923131",
+          "publication_year": 2021
+        },
+        {
+          "title": "A Linear-Time Algorithm for Computing the Complete Forcing Number and the Clar Number of Catacondensed Hexagonal Systems",
+          "doi": null,
+          "publication_year": 2015
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems II",
+          "doi": "https://doi.org/10.1007/s10910-022-01330-1",
+          "publication_year": 2022
+        },
+        {
+          "title": "Hardness of Forcing Unique Perfect Matchings in Bipartite Graphs of Maximum Degree 3",
+          "doi": "https://doi.org/10.48550/arxiv.2608.18617",
+          "publication_year": 2026
+        },
+        {
+          "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+          "doi": "https://doi.org/10.48550/arxiv.2612.13418",
+          "publication_year": 2026
+        },
+        {
+          "title": "Fractional forcing number of graphs",
+          "doi": "https://doi.org/10.1016/j.disc.2025.114739",
+          "publication_year": 2025
+        },
+        {
+          "title": "Computing the forcing spectrum of outerplanar graphs in polynomial time",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.063",
+          "publication_year": 2025
+        },
+        {
+          "title": "Graphs with large maximum forcing number",
+          "doi": "https://doi.org/10.48550/arxiv.2512.22761",
+          "publication_year": 2025
+        },
+        {
+          "title": "The minimum forcing number of graphs and involutory weighted adjacency matrices",
+          "doi": "https://doi.org/10.48550/arxiv.2611.11813",
+          "publication_year": 2026
+        },
+        {
+          "title": "Bricks in which every vertex is incident with a forcing edge",
+          "doi": "https://doi.org/10.48550/arxiv.2606.26594",
+          "publication_year": 2026
+        },
+        {
+          "title": "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes",
+          "doi": "https://doi.org/10.5281/zenodo.24807284",
+          "publication_year": 2026
+        },
+        {
+          "title": "Evidential force aggregation",
+          "doi": "https://doi.org/10.1109/icif.2003.177377",
+          "publication_year": 2003
+        },
+        {
+          "title": "Forcing a Unique Minimum Spanning Tree and a Unique Shortest Path",
+          "doi": "https://doi.org/10.1007/978-981-95-7127-7_25",
+          "publication_year": 2026
+        },
+        {
+          "title": "Maximum forcing number of TUC_4C_8 nanotubes and nanorings",
+          "doi": "https://doi.org/10.48550/arxiv.2611.37028",
+          "publication_year": 2026
+        },
+        {
+          "title": "Hexagonal systems with the one-to-one correspondence between geometric and algebraic Kekulé structures",
+          "doi": "https://doi.org/10.1016/j.dam.2017.07.011",
+          "publication_year": 2017
+        },
+        {
+          "title": "On the Complexity of Forcing and Anti-Forcing Minimum Cuts",
+          "doi": "https://doi.org/10.48550/arxiv.2609.33292",
+          "publication_year": 2026
+        },
+        {
+          "title": "Zhang–Zhang Polynomials of Multiple Zigzag Chains Revisited: A Connection with the John–Sachs Theorem",
+          "doi": "https://doi.org/10.3390/molecules26092524",
+          "publication_year": 2021
+        },
+        {
+          "title": "ZZ of regular m-tier benzenoid strips as extended strict order polynomials of associated posets part 1. Proof of equivalence",
+          "doi": "https://doi.org/10.46793/match.87-3.585l",
+          "publication_year": 2021
+        },
+        {
+          "title": "Laplacian Spectral Indices of Hexacyclic Systems",
+          "doi": "https://doi.org/10.46793/match.94-2.477o",
+          "publication_year": 2025
+        },
+        {
+          "title": "Independent sets in a graph and its δ-complement: two extremal characterisations, a defect refinement, and a sharp bound for connected non-regular graphs",
+          "doi": "https://doi.org/10.5281/zenodo.21746791",
+          "publication_year": 2026
+        },
+        {
+          "title": "A Dichotomy for Complex Boolean Holant with Binary Disequality",
+          "doi": "https://doi.org/10.48550/arxiv.2609.00219",
+          "publication_year": 2026
+        },
+        {
+          "title": "Dom-forcing in splitting graphs of paths, cycles and ladders",
+          "doi": "https://doi.org/10.5281/zenodo.24854976",
+          "publication_year": 2026
+        },
+        {
+          "title": "Pump selection and control energy in water networks with shared inlets",
+          "doi": "https://doi.org/10.5281/zenodo.25599734",
+          "publication_year": 2026
+        },
+        {
+          "title": "The Zarankiewicz number z(44;2) equals 302",
+          "doi": "https://doi.org/10.5281/zenodo.23396898",
+          "publication_year": 2026
+        },
+        {
+          "title": "Existence Is General; Stability Is Size-Limited: Hamiltonian-Cycle Branches in Edge-Space Turing Dynamics",
+          "doi": "https://doi.org/10.5281/zenodo.21936074",
+          "publication_year": 2021
+        },
+        {
+          "title": "Applications of Optical Birefringence: With Natural-Materials and Meta-Materials",
+          "doi": "https://doi.org/10.4233/uuid:35115149-ed67-4d73-98d1-ff81022cecae",
+          "publication_year": 2019
+        }
+      ]
+    },
+    "ldwc": {
+      "url": "https://api.openalex.org/works?filter=cites:W7249394384&select=title,doi,publication_year",
+      "reported_count": 1,
+      "results": [
+        {
+          "title": "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes",
+          "doi": "https://doi.org/10.5281/zenodo.24807284",
+          "publication_year": 2026
+        }
+      ]
+    },
+    "follow": {
+      "url": "https://api.openalex.org/works?filter=cites:W4400763572&select=title,doi,publication_year",
+      "reported_count": 5,
+      "results": [
+        {
+          "title": "Forcing, anti-forcing, global forcing and complete forcing on perfect matchings of graphs — A survey",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.022",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of multiple hexagonal chains",
+          "doi": "https://doi.org/10.2298/fil2601321h",
+          "publication_year": 2026
+        },
+        {
+          "title": "Bounds on the complete forcing numbers of graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.030",
+          "publication_year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of the Rook’s graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2025.10.031",
+          "publication_year": 2025
+        },
+        {
+          "title": "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes",
+          "doi": "https://doi.org/10.5281/zenodo.24807284",
+          "publication_year": 2026
+        }
+      ]
+    },
+    "cl": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22Clar%20number%22%20%22Barnette%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 3,
+      "results": [
+        {
+          "title": "Computing the clar number of nanotubes and other fullerenes",
+          "doi": "https://doi.org/10.22061/jdma.2022.843",
+          "publication_year": 2022
+        },
+        {
+          "title": "Mathematical aspects of fullerenes",
+          "doi": "https://doi.org/10.26493/1855-3974.834.b02",
+          "publication_year": 2016
+        },
+        {
+          "title": "Computing the forcing spectrum of outerplanar graphs in polynomial time",
+          "doi": "https://doi.org/10.1016/j.dam.2025.06.063",
+          "publication_year": 2025
+        }
+      ]
+    },
+    "lad": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22Barnette%20graphs%22%20%22ladder%22&select=title,doi,publication_year",
+      "reported_count": 2,
+      "results": [
+        {
+          "title": "Graph-Theoretic Concepts in Computer Science: 49th International Workshop, WG 2023, Fribourg, Switzerland, June 28–30, 2023, Revised Selected Papers",
+          "doi": "https://doi.org/10.1007/978-3-031-43380-1",
+          "publication_year": 2023
+        },
+        {
+          "title": "Star Colouring and Locally Constrained Graph Homomorphisms",
+          "doi": "https://doi.org/10.37236/12949",
+          "publication_year": 2025
+        }
+      ]
+    },
+    "bar": {
+      "url": "https://api.openalex.org/works?filter=to_publication_date:2026-12-26&search=%22Barnette%20graphs%22%20%22expansions%22&per_page=100&select=title,doi,publication_year",
+      "reported_count": 22,
+      "results": [
+        {
+          "title": "Exponentially Many Barnette Graphs with the Global $H^{+-}$ Property",
+          "doi": "https://doi.org/10.5281/zenodo.24054750",
+          "publication_year": 2026
+        },
+        {
+          "title": "A Counterexample to Prescribed-Cycle Recovery in Barnette Graphs",
+          "doi": "https://doi.org/10.5281/zenodo.21890732",
+          "publication_year": 2026
+        },
+        {
+          "title": "Forest certificates and Hamilton cycles in Barnette graphs with at most six uncovered vertices",
+          "doi": "https://doi.org/10.5281/zenodo.23028944",
+          "publication_year": 2026
+        },
+        {
+          "title": "Approximating Barnette’s Conjecture",
+          "doi": "https://doi.org/10.4230/lipics.gd.2025.6",
+          "publication_year": 2025
+        },
+        {
+          "title": "A characterization of normal $3$-pseudomanifolds with $g_2\\leq4$",
+          "doi": "https://doi.org/10.48550/arxiv.2202.06638",
+          "publication_year": 2022
+        },
+        {
+          "title": "A structure theorem for homology 4-manifolds with g2 ≤ 5",
+          "doi": "https://doi.org/10.1016/j.aam.2024.102705",
+          "publication_year": 2024
+        },
+        {
+          "title": "A characterization of normal 3-pseudomanifolds with at most two singularities",
+          "doi": "https://doi.org/10.1016/j.disc.2023.113588",
+          "publication_year": 2023
+        },
+        {
+          "title": "El problema del vendedor viajero en grafos cúbicos",
+          "doi": null,
+          "publication_year": 2012
+        },
+        {
+          "title": "Μια SAT διατύπωση για την εξέταση της εικασίας του Barnette",
+          "doi": "https://doi.org/10.26268/heal.uoi.18924",
+          "publication_year": 2025
+        },
+        {
+          "title": "A 9/7 -Approximation Algorithm for Graphic TSP in Cubic Bipartite Graphs",
+          "doi": "https://doi.org/10.4230/lipics.approx-random.2014.284",
+          "publication_year": 2013
+        },
+        {
+          "title": "Mathematical aspects of fullerenes",
+          "doi": "https://doi.org/10.26493/1855-3974.834.b02",
+          "publication_year": 2016
+        },
+        {
+          "title": "Lower-bound theorems for pseudomanifolds",
+          "doi": "https://doi.org/10.1007/bf02574038",
+          "publication_year": 1995
+        },
+        {
+          "title": "Remarks on Missing Faces and Generalized Lower Bounds on Face Numbers",
+          "doi": "https://doi.org/10.37236/74",
+          "publication_year": 2009
+        },
+        {
+          "title": "Exact square coloring of subcubic planar graphs",
+          "doi": "https://doi.org/10.1016/j.dam.2021.01.007",
+          "publication_year": 2021
+        },
+        {
+          "title": "Unified Resolution of One Hundred Benchmark Mathematical and Computational Problems via the Warren Meta-Functional - Sylvaunte Dequan Z Warren",
+          "doi": "https://doi.org/10.5281/zenodo.24084561",
+          "publication_year": 2026
+        },
+        {
+          "title": "Matching Cuts in Graphs of High Girth and H-Free Graphs",
+          "doi": "https://doi.org/10.1007/s00453-025-01318-8",
+          "publication_year": 2025
+        },
+        {
+          "title": "Matching Cuts in Graphs of High Girth and H-Free Graphs",
+          "doi": "https://doi.org/10.4230/lipics.isaac.2023.31",
+          "publication_year": 2023
+        },
+        {
+          "title": "On the hamiltonicity of a planar graph and its vertex‐deleted subgraphs",
+          "doi": "https://doi.org/10.1002/jgt.22864",
+          "publication_year": 2022
+        },
+        {
+          "title": "Face enumeration on flag complexes and flag spheres",
+          "doi": "https://doi.org/10.1142/9789811200489_0028",
+          "publication_year": 2019
+        },
+        {
+          "title": "A Characterization of Normal $4$-pseudomanifold with $g_2=3$",
+          "doi": "https://doi.org/10.48550/arxiv.2612.23460",
+          "publication_year": 2026
+        },
+        {
+          "title": "On a construction of some homology d-manifolds",
+          "doi": "https://doi.org/10.1016/j.disc.2025.114843",
+          "publication_year": 2025
+        },
+        {
+          "title": "2-distance, injective, and exact square list-coloring of planar graphs with maximum degree 4",
+          "doi": "https://doi.org/10.1016/j.disc.2023.113405",
+          "publication_year": 2023
+        }
+      ]
+    },
+    "cross": {
+      "url": "https://api.crossref.org/works?query.title=complete%20forcing%20number&rows=180&select=title,DOI,published",
+      "screened": 180,
+      "filter": "case-insensitive complete[space/hyphen]+forcing in first title",
+      "results": [
+        {
+          "title": "Complete forcing numbers of graphs",
+          "doi": "10.26493/1855-3974.2706.3c8",
+          "year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of complete and almost-complete multipartite graphs",
+          "doi": "10.1007/s10878-023-01078-7",
+          "year": 2023
+        },
+        {
+          "title": "Forcing, anti-forcing, global forcing and complete forcing on perfect matchings of graphs — A survey",
+          "doi": "10.1016/j.dam.2025.06.022",
+          "year": 2025
+        },
+        {
+          "title": "Complete forcing numbers of rectangular polynominoes",
+          "doi": "10.32817/ams.1.1.7",
+          "year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of primitive coronoids",
+          "doi": "10.1007/s10878-015-9881-y",
+          "year": 2015
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems",
+          "doi": "10.1007/s10910-021-01261-3",
+          "year": 2021
+        },
+        {
+          "title": "Complete forcing numbers of (4,6)-fullerenes",
+          "doi": "10.1016/j.dam.2024.07.001",
+          "year": 2024
+        },
+        {
+          "title": "Complete forcing numbers of hexagonal systems II",
+          "doi": "10.1007/s10910-022-01330-1",
+          "year": 2022
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed phenylene systems",
+          "doi": "10.2298/fil2324309w",
+          "year": 2023
+        },
+        {
+          "title": "Complete forcing numbers of the Rook’s graphs",
+          "doi": "10.1016/j.dam.2025.10.031",
+          "year": 2026
+        },
+        {
+          "title": "Complete Forcing Numbers of Spiro Hexagonal Systems",
+          "doi": "10.1080/10406638.2019.1600560",
+          "year": 2019
+        },
+        {
+          "title": "Complete forcing numbers of catacondensed hexagonal systems",
+          "doi": "10.1007/s10878-013-9624-x",
+          "year": 2013
+        },
+        {
+          "title": "Complete forcing numbers of multiple hexagonal chains",
+          "doi": "10.2298/fil2601321h",
+          "year": 2026
+        },
+        {
+          "title": "Complete Forcing Numbers of Random Multiple Hexagonal Chains",
+          "doi": "10.1080/10406638.2021.1996404",
+          "year": 2021
+        },
+        {
+          "title": "Bounds on the complete forcing numbers of graphs",
+          "doi": "10.1016/j.dam.2025.10.030",
+          "year": 2026
+        }
+      ]
+    },
+    "arx": {
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22complete%20forcing%22&max_results=100",
+      "reported_count": 31,
+      "results": [
+        {
+          "title": "The complete forcing numbers of hexagonal systems",
+          "url": "http://arxiv.org/abs/2009.04165v2",
+          "year": "2020"
+        },
+        {
+          "title": "Bounds on the Complete Forcing Numbers of Graphs",
+          "url": "http://arxiv.org/abs/2409.17306v2",
+          "year": "2024"
+        },
+        {
+          "title": "More about lambda-support iterations of <lambda-complete forcing notions",
+          "url": "http://arxiv.org/abs/1105.6049v3",
+          "year": "2011"
+        },
+        {
+          "title": "Iteration of lambda-complete forcing notions not collapsing lambda^+",
+          "url": "http://arxiv.org/abs/math/9906024v3",
+          "year": "1999"
+        },
+        {
+          "title": "Reasonably complete forcing notions",
+          "url": "http://arxiv.org/abs/math/0508272v1",
+          "year": "2005"
+        },
+        {
+          "title": "The last forcing standing with diamonds",
+          "url": "http://arxiv.org/abs/1406.4217v2",
+          "year": "2014"
+        },
+        {
+          "title": "Zero Forcing on Maximal Outerplanar Graphs: Capacities and Phase Repair",
+          "url": "http://arxiv.org/abs/2610.31138v1",
+          "year": "2026"
+        },
+        {
+          "title": "Cardinal preserving ideals",
+          "url": "http://arxiv.org/abs/math/9605234v1",
+          "year": "1996"
+        },
+        {
+          "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+          "url": "http://arxiv.org/abs/2612.13418v1",
+          "year": "2026"
+        },
+        {
+          "title": "Forcing isomorphism",
+          "url": "http://arxiv.org/abs/math/9301208v1",
+          "year": "1993"
+        },
+        {
+          "title": "Conflict-based Force Aggregation",
+          "url": "http://arxiv.org/abs/cs/0305029v1",
+          "year": "2003"
+        },
+        {
+          "title": "Evidential Force Aggregation",
+          "url": "http://arxiv.org/abs/cs/0309025v1",
+          "year": "2003"
+        },
+        {
+          "title": "Introducing PHAEDRA: a new spectral code for simulations of relativistic magnetospheres",
+          "url": "http://arxiv.org/abs/1110.6669v2",
+          "year": "2011"
+        },
+        {
+          "title": "Alternative Cichoń Diagrams and Forcing Axioms Compatible with CH",
+          "url": "http://arxiv.org/abs/2008.04900v1",
+          "year": "2020"
+        },
+        {
+          "title": "A Nonlinear ODE System for the Unsteady Hydrodynamic Force -- A New Approach",
+          "url": "http://arxiv.org/abs/2410.13892v1",
+          "year": "2024"
+        },
+        {
+          "title": "Adversarial stability of null-space and residual networks",
+          "url": "http://arxiv.org/abs/2612.06333v1",
+          "year": "2026"
+        },
+        {
+          "title": "Complete centroaffine extremal hypersurfaces and centroaffine Bernstein conjecture",
+          "url": "http://arxiv.org/abs/2610.09332v1",
+          "year": "2026"
+        },
+        {
+          "title": "Prescription for the rotational and orbital evolution of main-sequence binaries undergoing resonance locking",
+          "url": "http://arxiv.org/abs/2611.22660v1",
+          "year": "2026"
+        },
+        {
+          "title": "Vibrational properties of metastable polymorph structures by machine learning",
+          "url": "http://arxiv.org/abs/1803.09827v1",
+          "year": "2018"
+        },
+        {
+          "title": "Compact LED-Based Displacement Sensing for Robot Fingers",
+          "url": "http://arxiv.org/abs/2410.03481v4",
+          "year": "2024"
+        },
+        {
+          "title": "Force-Sensor-Less Bilateral Teleoperation Control of Dissimilar Master-Slave System with Arbitrary Scaling",
+          "url": "http://arxiv.org/abs/2002.04874v1",
+          "year": "2020"
+        },
+        {
+          "title": "Completeness of the Model Space Does Not Force Regularity for Infinite-Dimensional Lie Groups",
+          "url": "http://arxiv.org/abs/2607.28557v2",
+          "year": "2026"
+        },
+        {
+          "title": "Logical Bell-State Verification with Limited Syndrome Information",
+          "url": "http://arxiv.org/abs/2612.09580v1",
+          "year": "2026"
+        },
+        {
+          "title": "Are the photospheric sunspots magnetically force-free in nature?",
+          "url": "http://arxiv.org/abs/1009.5164v1",
+          "year": "2010"
+        },
+        {
+          "title": "Reinforcement Learning for Execution under Dynamic Fees in a Closed-Loop DEX Simulator",
+          "url": "http://arxiv.org/abs/2607.10960v1",
+          "year": "2026"
+        },
+        {
+          "title": "Bourgain-uo sequential completeness in vector lattices",
+          "url": "http://arxiv.org/abs/2512.14949v2",
+          "year": "2025"
+        },
+        {
+          "title": "In-situ determination of the mechanical properties of gliding or non-motile bacteria by Atomic Force Microscopy under physiological conditions without immobilization",
+          "url": "http://arxiv.org/abs/1212.6113v3",
+          "year": "2012"
+        },
+        {
+          "title": "On the Force-Freeness of the Photospheric Sunspot Magnetic Fields as Observed from Hinode (SOT/SP)",
+          "url": "http://arxiv.org/abs/1109.3156v1",
+          "year": "2011"
+        },
+        {
+          "title": "A Lightweight Hybrid Approach for Milling Force Reconstruction from Internal Machine Signals",
+          "url": "http://arxiv.org/abs/2611.25921v1",
+          "year": "2026"
+        },
+        {
+          "title": "Deep learning-based prediction of time-resolved adhesive forces in viscoelastic Hertzian contacts",
+          "url": "http://arxiv.org/abs/2607.19060v2",
+          "year": "2026"
+        },
+        {
+          "title": "Fifteen years of the variable infrared sky with the WISE Transients Project (WTP): Processing architecture and public data release",
+          "url": "http://arxiv.org/abs/2611.38160v1",
+          "year": "2026"
+        }
+      ]
+    },
+    "semantic": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22complete%20forcing%22&fields=title,year,externalIds",
+      "status": 429
+    },
+    "scholar": {
+      "url": "https://scholar.google.com/scholar?q=%22complete+forcing%22+%22frames%22+graphs",
+      "status": 403
+    }
+  },
+  "reference": {
+    "url": "https://api.datacite.org/dois/10.4230/lipics.gd.2025.6",
+    "creators": [
+      "Bekos, Michael A.",
+      "Kaufmann, Michael",
+      "Pfister, Maximilian"
+    ],
+    "doi": "10.4230/lipics.gd.2025.6",
+    "titles": [
+      {
+        "lang": "en",
+        "title": "Approximating Barnette’s Conjecture"
+      }
+    ],
+    "publisher": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
+    "publicationYear": 2025,
+    "container": {
+      "type": "Series",
+      "identifier": "10.4230/LIPIcs.GD.2025",
+      "identifierType": "DOI",
+      "title": "LIPIcs, Volume 357, GD 2025",
+      "volume": "357",
+      "number": "6",
+      "firstPage": "6:1",
+      "lastPage": "6:7"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lean Theta
+Lean Incidence
+Lean Ladder
+Lean Core
+Lean Three
+Lean Two
+Lean Loss
+Lean Bags
+Lean Squares
+Lean Packing
+Lean Facial
+Lean Individual
+Lean Force
+Lean Anti
+Lean Faces
+Lean Fries
+Lean Even
+Lean Double
+Lean Sphere
+Lean Components
+Lean Model
+Lean axiom checks: 201

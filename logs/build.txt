@@ -1,0 +1,14 @@
+Local build record for review edition 2, 2026-12-26
+Lean 4.36.0 x86_64 Linux commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+21 source modules and Audit, no Mathlib, 201 public theorem axiom reports.
+No proof placeholders, extra axioms or native_decide in the project sources.
+The review protocol and scope are recorded in docs/FORMALIZATION.md.
+Generator: unmodified plantri 5.5 compiled with gcc -O3.
+Census: g++ -std=c++17 -O3 -Wall. 2306 entries and 1611416 perfect matchings.
+Python independent verifier: 2306 graphs, 103 explicit minimal row lists.
+Packing < cover at IDs 790 and 1566 only, 19 < 20 in each.
+Independent F and Af upper and lower checks: 57 graphs.
+Family checks: 16 structural and count checks, 11 full tests over 41762 matchings.
+Dual/primal checks: 832 vertices, 896 facial frames, all pair conflicts.
+Paper: Tectonic 0.15.0, --only-cached --reruns 2 --keep-logs.
+Nine A4 pages. No overfull or underfull boxes, missing references or missing glyph warnings.

@@ -1,0 +1,388 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,graphicx}
+\usepackage{xurl}
+\definecolor{ink}{HTML}{173753}
+\definecolor{teal}{HTML}{006B66}
+\definecolor{rust}{HTML}{A63C1C}
+\usepackage[colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\newcommand{\doi}[1]{\mbox{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}}
+\newcommand{\cf}{\operatorname{cf}}
+\newcommand{\cl}{\operatorname{Cl}}
+\newcommand{\fr}{\operatorname{Fr}}
+\newcommand{\af}{\operatorname{af}}
+\newcommand{\Af}{\operatorname{Af}}
+\newcommand{\fac}{\tau_{\mathrm{face}}}
+\newcommand{\pa}{\nu_{\mathrm{fr}}}
+\newcommand{\T}{T(p_0,p_1,p_2)}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\raggedbottom
+\setlength{\emergencystretch}{1em}
+\title{\color{ink}\bfseries Frame packing and complete forcing in cubic bipartite plane graphs}
+\author{Wangchaohong Ke\\
+\small School of Chemistry and Molecular Engineering,\\
+\small East China University of Science and Technology, Shanghai 200237, China\\
+\small \texttt{kewangchaohong@gmail.com} \quad ORCID: \href{https://orcid.org/0009-0005-2875-719X}{0009-0005-2875-719X}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+An edge set that forces every perfect matching must meet both alternating halves of each conformal cycle. Can one certify its minimum size by packing disjoint halves? We exhibit an infinite family of cubic bipartite polyhedra where the answer is negative. With parameter sum $P$, the facial minimum, frame packing number, fractional optimum and complete forcing number are respectively $3P$, $3P+1$, $3P+3/2$ and $3P+2$. The maximum forcing and anti-forcing numbers sum to $3P$. The smallest member has 32 vertices and only squares and octagons. In a second family the facial cover is smaller than the packing, which equals both the complete forcing number and the sum of the two maxima. A reproducible enumeration through 32 vertices finds the first separation of the facial and full minima at order 24 and the first packing gap at order 32 in this graph class.
+\end{abstract}
+\noindent\small\textbf{MSC 2020}\quad 05C70, 05C92, 05C10, 68V20
+\hfill\textbf{Keywords}\quad perfect matching, frame, ladder\normalsize
+
+\section{The question and the two separations}
+A set $S\subseteq E(G)$ is \emph{complete forcing} if $S\cap M\subseteq N$ implies $M=N$ for every pair of perfect matchings $M,N$ of $G$. Its minimum size is $\cf(G)$. This condition tests all ordered differences $M\setminus N$ for $M\ne N$. Testing just the symmetric differences gives global forcing, a weaker requirement.
+
+A cycle is \emph{conformal} if the rest of the graph has a perfect matching. The two alternating halves of an even conformal cycle are its \emph{frames}. Each frame is an ordered difference by extending both halves with the same outside matching. Conversely, each nonempty ordered difference is a disjoint union of frames, by decomposing the symmetric difference into cycles. Thus $\cf$ is the minimum size of a set meeting all frames. Let $\pa$ be the maximum number of pairwise edge-disjoint frames and let $\fac$ be the minimum number of edges meeting just the facial frames, including those on the outer face. The fractional cover allows nonnegative edge weights summing to at least one on each frame. The fractional packing assigns nonnegative weights to frames with total weight at most one at each edge. Summing incidences bounds every fractional packing by every fractional cover.
+
+A subset of a perfect matching forces it when no other perfect matching contains that subset. For a perfect matching $M$, the least sizes of a subset of $M$ forcing it and of a subset of $E(G)\setminus M$ whose deletion leaves only $M$ are $f(G,M)$ and $\af(G,M)$. Their maxima are $F$ and $\Af$. The Clar and Fries numbers $\cl$ and $\fr$ maximize the numbers of vertex-disjoint and unrestricted alternating faces, respectively, for a single matching.
+
+Shi, Wang and Zhang~\cite{SWZ} identified these two facial invariants with $F$ and $\Af$ on $(4,6)$-fullerenes. He and Zhang~\cite{HZ} proved $\cf\ge\cl+\fr$ there and conjectured equality. Xu and Yan~\cite{XY} give a proof and an optimal packing using facial frames in a recent preprint. L\"u, Deng and Wu~\cite[p.~26]{LDW} ask which classes have $\cf=\pa$. We investigate what happens as soon as larger faces are allowed. Our proofs do not require the preprint's theorem.
+
+Throughout, a cubic bipartite polyhedron means a finite simple 3-connected cubic bipartite graph embedded on the sphere. No chemical realizability is assumed.
+\begin{theorem}\label{thm:theta}
+For integers $p_i\ge2$ put $P=p_0+p_1+p_2$ and $h=|\{i:p_i=2\}|$.
+The cubic bipartite polyhedron $\T$ defined below has $4P+8$ vertices. Its parameters satisfy
+\[
+ \fac=3P,\qquad \pa=3P+1,\qquad
+ \nu^*=\tau^*=3P+\tfrac32,\qquad \cf=3P+2,
+\]
+where the stars denote fractional frame packing and cover. Moreover
+\[
+ F=\cl=P,\qquad \Af=2P,\qquad \fr=2P-2+\min\{2,h\}.
+\]
+\end{theorem}
+In particular, $T(2,2,2)$ has $\cl+\fr=F+\Af=18$, yet $\cf=20$. Section~\ref{sec:cross} gives a different family with $\fac<\pa=\cf$. Both examples lie outside the hypotheses of the fullerene conjecture.
+
+\section{Three odd ladders}
+All strip indices are modulo three. Ladder $i$ has columns $0,\ldots,n_i$, where $n_i=2p_i$, with top and bottom vertices $a^i_j,b^i_j$. Each column has a rung. Consecutive columns have a top and a bottom rail edge, called the pair at gap $j$ between $j$ and $j+1$. Add poles $x,y$ and the nine connectors
+\[
+ P_i=xa^i_0,\qquad C_i=b^i_0a^{i+1}_{n_{i+1}},\qquad Q_i=b^i_{n_i}y.
+\]
+Write $U_i=\{P_i,C_i,Q_{i+1}\}$ and let $V_i$ consist of the left rung of $i$ and the right rung of $i+1$. The edges of $U_i$ and $V_i$ alternate along one of three internally disjoint paths of length five from $x$ to $y$.
+
+\begin{figure}[ht]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(134,68)(-7,-2)
+\color{teal}\linethickness{0.8pt}
+\put(24,60){\line(1,0){24}}
+\put(72,0){\line(1,0){24}}
+\put(24,0){\line(1,0){24}}
+\put(24,0){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(48,0){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(36,5){\line(1,0){24}}
+\put(36,5){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(60,5){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(36,5){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(60,5){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,10){\line(1,0){24}}
+\put(48,10){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(72,10){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(48,10){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,10){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(60,15){\line(1,0){24}}
+\put(60,15){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(84,15){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(60,15){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(84,15){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,20){\line(1,0){24}}
+\put(31,10){\makebox(0,0){\small $\color{ink} L_{0}$}}
+\put(24,20){\line(1,0){24}}
+\put(24,20){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(48,20){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(36,25){\line(1,0){24}}
+\put(36,25){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(60,25){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(36,25){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(60,25){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,30){\line(1,0){24}}
+\put(48,30){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(72,30){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(48,30){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,30){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(60,35){\line(1,0){24}}
+\put(60,35){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(84,35){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(60,35){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(84,35){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,40){\line(1,0){24}}
+\put(31,30){\makebox(0,0){\small $\color{ink} L_{2}$}}
+\put(24,40){\line(1,0){24}}
+\put(24,40){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(48,40){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(36,45){\line(1,0){24}}
+\put(36,45){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(60,45){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(36,45){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(60,45){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,50){\line(1,0){24}}
+\put(48,50){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(72,50){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(48,50){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,50){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(60,55){\line(1,0){24}}
+\put(60,55){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(84,55){\rotatebox{22.619865}{\rule[-.4pt]{13mm}{.8pt}}}
+\put(60,55){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(84,55){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,60){\line(1,0){24}}
+\put(31,50){\makebox(0,0){\small $\color{ink} L_{1}$}}
+\color{rust}\linethickness{1.2pt}
+\put(0,0){\line(1,0){24}}
+\put(12,2.3){\makebox(0,0){\small $P_{0}$}}
+\put(48,0){\line(1,0){24}}
+\put(64.5,2.3){\makebox(0,0){\small $C_{0}$}}
+\put(96,0){\line(1,0){24}}
+\put(108,2.3){\makebox(0,0){\small $Q_{1}$}}
+\put(0,0){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(24,0){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,0){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,0){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(96,0){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(120,0){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(-4,0){\makebox(0,0){\small $\color{ink}x$}}
+\put(124,0){\makebox(0,0){\small $\color{ink}y$}}
+\put(0,20){\line(1,0){24}}
+\put(12,22.3){\makebox(0,0){\small $P_{2}$}}
+\put(48,20){\line(1,0){24}}
+\put(64.5,22.3){\makebox(0,0){\small $C_{2}$}}
+\put(96,20){\line(1,0){24}}
+\put(108,22.3){\makebox(0,0){\small $Q_{0}$}}
+\put(0,20){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(24,20){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,20){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,20){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(96,20){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(120,20){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(-4,20){\makebox(0,0){\small $\color{ink}x$}}
+\put(124,20){\makebox(0,0){\small $\color{ink}y$}}
+\put(0,40){\line(1,0){24}}
+\put(12,42.3){\makebox(0,0){\small $P_{1}$}}
+\put(48,40){\line(1,0){24}}
+\put(64.5,42.3){\makebox(0,0){\small $C_{1}$}}
+\put(96,40){\line(1,0){24}}
+\put(108,42.3){\makebox(0,0){\small $Q_{2}$}}
+\put(0,40){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(24,40){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,40){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,40){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(96,40){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(120,40){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(-4,40){\makebox(0,0){\small $\color{ink}x$}}
+\put(124,40){\makebox(0,0){\small $\color{ink}y$}}
+\put(0,60){\line(1,0){24}}
+\put(12,62.3){\makebox(0,0){\small $P_{0}$}}
+\put(48,60){\line(1,0){24}}
+\put(64.5,62.3){\makebox(0,0){\small $C_{0}$}}
+\put(96,60){\line(1,0){24}}
+\put(108,62.3){\makebox(0,0){\small $Q_{1}$}}
+\put(0,60){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(24,60){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(48,60){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(72,60){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(96,60){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(120,60){\makebox(0,0){\color{ink}\small$\bullet$}}
+\put(-4,60){\makebox(0,0){\small $\color{ink}x$}}
+\put(124,60){\makebox(0,0){\small $\color{ink}y$}}
+\end{picture}
+\caption{The three strips of $T(2,2,2)$ cut open along path 0. Identify the top and bottom paths, then identify all copies of each pole. Red edges are connectors. Each sloping pair of lines forms the rails of one ladder.}
+\label{fig:theta}
+\end{figure}
+
+Draw the three paths on the sphere. In the region between paths $i-1$ and $i$, connect the right rung on the first path to the left rung on the second by ladder $i$ as in Figure~\ref{fig:theta}. The remaining faces in this region each use one entire rail. The top face uses $P_i,C_{i-1}$, the left rung of $i-1$ and $P_{i-1}$. The bottom face uses $Q_i,C_i$, the right rung of $i+1$ and $Q_{i+1}$. There are $2P$ squares and two faces of length $2p_i+4$ for each $i$. The graph is simple and cubic. Its faces are even, so it is bipartite. The displayed boundaries are cycles and no two share more than one edge. Indeed, long faces on the same side meet at a pole edge, opposite sides can share only a connector $C_j$, and the assertion for squares follows along each ladder. Thus the dual is a simple spherical triangulation, so the primal is 3-connected.
+
+\subsection*{Matching states}
+Use the same letters for the indicators of the connectors in a matching. Locally put $(p,c,d,q)=(P_i,C_i,C_{i-1},Q_i)$. Bipartite balance within the ladder gives $p+d=c+q$. The six possibilities have the following interpretation.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+State & Ports $(p,c,d,q)$ & Inside the ladder\\
+\midrule
+Ordinary & $(u,u,v,v)$, $u,v\in\{0,1\}$ & Remove whole ends, then tile\\
+$X$ & $(1,0,0,1)$ & Bottom rail at gap 0, then alternate\\
+$Y$ & $(0,1,1,0)$ & Top rail at gap 0, then alternate\\
+\bottomrule
+\end{tabular}
+\end{center}
+An ordinary tiling uses single rungs and horizontal pairs at nonconsecutive gaps. This follows by considering the first available column. In either staggered state the uncovered corner forces the next rail and the same rule propagates. Globally $\sum P_i=\sum Q_i=1$. If all strips are ordinary, exactly one $U_i$ is present and all other connectors are absent. Conversely, if exactly one $C_i$ is used, the balance equations force $P_i$ and $Q_{i+1}$, hence all strips are ordinary.
+
+\section{Fractional and integral packing}
+Both frames of each square are available. To see this, prescribe all rungs except the two replaced by a suitable $U_i$. For any given strip one may choose the path avoiding that strip entirely. The square then alternates. Also, for distinct $i,j$, $U_i\cup V_j$ is a frame. Switch the unique selected path from $i$ to $j$, keeping all interior rungs.
+
+The $2P$ rail pairs and $P$ disjoint pairs of consecutive rungs give $3P$ disjoint facial frames. Conversely, mark every odd-indexed rung and one rail per gap, choosing the top rail at gaps 0 and 1 and the bottom rail elsewhere. On each long rail both gap parities occur among the marks. This meets every facial frame and proves $\fac=3P$.
+
+For an integral packing add one frame $U_i\cup V_j$ to the $2P$ rail pairs and $P$ rung pairs. The two rungs in $V_j$ are ends in different strips. In each such strip choose its $p_i$ rung pairs leaving that end free. For a fractional packing give weight one to every rail pair, one half to every consecutive rung pair, and one half to each $U_i\cup V_{i+1}$. Interior rungs occur twice at half weight, end rungs once in each of the two latter groups. The total is $3P+3/2$.
+
+\begin{lemma}\label{lem:two}
+For distinct perfect matchings $M,N$ the difference $M\setminus N$ contains at least two ladder edges.
+\end{lemma}
+\begin{proof}
+In a staggered strip $M$ uses $2p_i$ rails. An ordinary $N$ shares at most $p_i$ of them and the other staggered state shares none. In the reverse direction an ordinary strip with $s$ removed ends has $2p_i+1-s$ matching edges. A staggered pattern shares at most $\lfloor(2p_i+1-s)/2\rfloor$ of them, one per horizontal pair. At least $p_i\ge2$ are lost even for $s=2$.
+
+It remains to consider changes between ordinary states, with every staggered strip fixed. At each end both connector indicators then change together or stay fixed. Consequently all three indicators on any $U_i$ change by the same signed amount. If any change occurs, $\sum P_i=1$ forces a gain of an entire $U_i$ in $N$. The newly occupied ends lie in distinct strips, each losing a ladder edge of $M$. With fixed connectors a change of tiling is a change of perfect matching on the residual graph, which loses at least two edges in a simple graph.
+\end{proof}
+
+Weight every ladder edge by $1/2$ and every connector by zero. Lemma~\ref{lem:two} gives a fractional cover of weight $(6P+3)/2$. This matches the fractional packing. Rounding down bounds the integral packing by $3P+1$, attained above. Rounding up gives $\cf\ge3P+2$.
+
+\section{A complete forcing set at the rounded bound}
+Mark one rail per gap according to the following two rules. A letter prescribes the rail used by that staggered state. In each row $n=2p_i$.
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+Rule & Marked rungs & Gaps marked $X$ & Gaps marked $Y$\\
+\midrule
+E & Even columns & $1,\ldots,n-2$ & $0,n-1$\\
+O & Odd columns & $0,1$ & $2,\ldots,n-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Apply E to two ladders and O to the third. There are $3P+2$ marks. Suppose that every mark used by $M$ is also used by $N$.
+
+\begin{lemma}\label{lem:transfer}
+Under E no connector incident with the strip can be gained in $N$. Under O the signed differences $p-c$ and $q-d$ are unchanged. Under either rule, if all ports agree, the internal matching agrees.
+\end{lemma}
+\begin{proof}
+Under E, state $X$ forces itself since its marks include adjacent gaps 1 and 2. State $Y$ requires marks at both extreme gaps. An ordinary successor then has both ends present inside the ladder, losing all connectors. The two staggered states cannot contain each other's nonempty records.
+
+Between ordinary states, E prevents any present end from being removed. Its rung or one edge of its horizontal pair was marked. An ordinary predecessor of $Y$ is impossible by examining column 2. A rung there is marked, and both adjacent gaps are marked $X$. An ordinary predecessor of $X$ must have removed both ends, since at a present end the marked rung or the marked $Y$ rail would obstruct containment. This proves the first assertion.
+
+Under O each staggered state has two consecutive marked gaps and forces itself. An ordinary predecessor of a staggered state would have to cover columns 1 and 3 without their marked rungs. The pairs covering them give an $X$ mark and a $Y$ mark, a contradiction. Thus ordinary states stay ordinary, proving the second assertion. Finally, with fixed ordinary ports every old pair persists by its marked rail. A new pair would remove a marked rung at one of its two columns. Staggered states already have unique interiors.
+\end{proof}
+
+Any new connector would need to avoid both E strips. This leaves only a pole edge of the O strip. Its gain would require a gain at the other port of the same end by Lemma~\ref{lem:transfer}. That connector meets an E strip. Thus there are no gains, and both poles keep their edges. On O both $C$ indicators are now fixed. Balance propagates this to the last $C$ indicator. The lemma recovers the tilings. This proves the asserted value of $\cf$.
+
+\section{Matching-specific and facial invariants}\label{sec:matching}
+We give direct constructions. They also describe what is lost when a single set of marks must work for all matchings.
+
+\subsection*{Lower bounds on $F$ and $\Af$}
+Take $M$ with one $U_i$ and all remaining rungs. In each strip at most one end is removed. Grouping consecutive available columns into pairs gives $p_j$ disjoint alternating squares in strip $j$. Therefore $F\ge\cl\ge P$. For anti-forcing, the $2P-2$ alternating squares have disjoint nonmatching rail pairs. Switch to $U_{i+1}$ and restore the two rungs $V_i$. The new edges are $U_{i+1}\cup V_i$. Instead switch to $U_{i-1}$ and cover each freed end and its neighbour by a horizontal pair. The new edges are $U_{i-1}$ and these four rails. The pairs fit since $n_i=2p_i\ge4$ keeps columns $\{0,1\}$ disjoint from column $n_i$ used by $U_{i-1}$ (and symmetrically on strip $i+1$). These two differences are disjoint from each other and from the $2P-2$ rail pairs above. Hence $\Af\ge2P$.
+
+\subsection*{Forcing an individual matching}
+For an ordinary strip take the marks belonging to $M$ under rule O. There are $p_i$ of them, one per odd column, either its rung or a rail from its horizontal pair. Under E there is one per available even column. If all strips are ordinary, apply E on the two strips each losing one end, and O on the other. The complete forcing construction then selects exactly $P$ edges of $M$.
+
+If any strip is staggered, use its first two rails to force that state. Use O on every ordinary strip. Lemma~\ref{lem:transfer} keeps ordinary strips ordinary. Any change of connectors must then switch entire triples $U_i$ as in Lemma~\ref{lem:two}. One fixed staggered strip fixes the status of a connector in each of two distinct triples. The pole sum fixes the last triple and the records recover the tilings. This costs at most $P$, proving $F=\cl=P$.
+
+\subsection*{Anti-forcing an individual matching}
+To keep a staggered strip fixed, delete the opposite rail in each gap except gap 0 and also delete rung 2. This costs $2p_i$. The other staggered state is impossible. In an ordinary tiling column 2 would require its rung or a pair at gap 1 or 2, all blocked.
+
+First suppose there is a staggered strip. In each ordinary strip delete the odd-column rung of each horizontal pair and one rail at every unpaired gap. There are at least $p_i\ge2$ unpaired gaps. Choose one deletion on an $X$ rail and another on a $Y$ rail, excluding both staggered states. No new pair can occur, and no old pair can disappear since its odd column is interior and its rung was deleted. With one staggered strip fixed the connector argument above applies. This costs $2p_i$ per strip.
+
+Now suppose every strip is ordinary, with $U_i$ selected. Delete the two unused $C$ edges. On each strip use the same odd-rung deletions for pairs. Delete one rail at every unpaired gap \emph{inside the available interval}, choosing at least one $X$ rail. This is possible since an interval with one end removed has $2p_j-1$ gaps and at most $p_j$ pairs. The two removed ends thus save two deletions overall. If $C_i$ disappears, all $C$ indicators vanish, forcing a common index for the two pole edges and state $X$ there. This is excluded. With $C_i$ retained the connectors are determined, and the available intervals and their pairs are fixed. The total cost is $2P$, so $\Af=2P$.
+
+\subsection*{Fries number}
+Charge a long face to the strip whose full rail it uses. If such a face alternates, that rail's vertices must all be matched on its boundary. Hence the strip has no matching rung and has at most $p_i$ alternating squares. In a staggered strip no square alternates, so the contribution including long faces is at most two, a loss of at least two from $2p_i$. Every strip contributes at most $2p_i$.
+
+With all strips ordinary the two strips missing one end contribute at most $\max(2p_i-1,p_i+2)$. The first term applies without an alternating long face. This gives the stated upper bound, since at most $\min(2,h)$ of the two can have $p_i=2$. For equality choose the path whose two incident strips contain as many indices with $p_i=2$ as possible. Use all available rungs, except that in each incident strip with $p_i=2$ tile the four available columns by two horizontal pairs. Both long faces of such a strip alternate. Indeed at its removed end both connectors are used, and at the other end neither is used. More explicitly, if $U_i$ is selected, the top face on strip $i$ uses the left rung of the untouched strip $i-1$ and the bottom face contains the unmatched right rung of $i+1$. On strip $i+1$ the top face contains the unmatched left rung of $i$ and the bottom face uses the right rung of the untouched strip. The connector pattern therefore alternates on each of these faces whenever its rail is tiled by pairs. The fully present third strip keeps all rungs. Thus the same matching used for the two lower bounds attains $F$ and $\Af$ simultaneously, while the construction just given attains $\fr$. This finishes Theorem~\ref{thm:theta}.
+
+\section{Two even ladders}\label{sec:cross}
+Let $D(p,q)$ consist of ladders $A,B$ with $2p,2q$ columns, $p,q\ge3$, joined by four edges $e_{ij}$ from end $i$, row $j$ of $A$ to end $j$, row $i$ of $B$. Index ends and rows from 0. Swapping the coordinates reverses the cyclic order of corners, giving the embedding below. Each nonsquare face uses a long rail, two connectors and an end rung on the other ladder. The lengths are $2p+2$ and $2q+2$, twice each. The simple facial cycles share at most one edge per pair, so again we have a cubic bipartite polyhedron.
+
+\begin{figure}[ht]
+\centering
+\setlength{\unitlength}{.8mm}
+\begin{picture}(116,47)(-8,-6)
+\color{teal}\linethickness{0.85pt}
+\multiput(0,0)(0,34){2}{\line(1,0){40}}
+\multiput(0,0)(8,0){6}{\line(0,1){34}}
+\multiput(60,0)(40,0){2}{\line(0,1){34}}
+\multiput(60,0)(0,6.8){6}{\line(1,0){40}}
+\color{rust}\linethickness{1.2pt}
+\put(40,0){\line(1,0){20}}
+\put(40,34){\line(1,0){20}}
+\put(0,34){\line(0,1){5}}\put(0,39){\line(1,0){100}}\put(100,34){\line(0,1){5}}
+\put(0,0){\line(0,-1){5}}\put(0,-5){\line(1,0){100}}\put(100,0){\line(0,-1){5}}
+\color{ink}
+\multiput(0,0)(8,0){6}{\makebox(0,0){$\bullet$}}
+\multiput(0,34)(8,0){6}{\makebox(0,0){$\bullet$}}
+\multiput(60,0)(0,6.8){6}{\makebox(0,0){$\bullet$}}
+\multiput(100,0)(0,6.8){6}{\makebox(0,0){$\bullet$}}
+\put(20,17){\makebox(0,0){$A$}}
+\put(80,17){\makebox(0,0){$B$}}
+\end{picture}
+\caption{The two ladders of $D(3,3)$. The red connectors alternate with four end rungs on a nonfacial cycle. Bends on the outer connectors carry no vertices.}
+\end{figure}
+\begin{theorem}\label{thm:double}
+For $R=p+q$ the graph $D(p,q)$ has $4R$ vertices and satisfies
+\[
+  \cl=F=R,\quad \fr=2R-2,\quad \Af=2R-1,\quad \fac=3R-2,\quad
+  \pa=\cf=3R-1.
+\]
+\end{theorem}
+\begin{proof}
+All rungs give a perfect matching alternating on all squares. Disjoint pairs of columns attain the vertex bound $R$ for Clar. If a long face of a ladder with $2s$ columns alternates, no matching rung occurs there. That ladder contributes at most $s$ alternating squares and two long faces, at most $2s-1$ since $s\ge3$. This proves the Fries formula.
+
+In each ladder pack all $2s-1$ rail pairs and $s$ disjoint consecutive rung pairs. For the facial cover mark odd rungs, the top rail at gaps 0 and 1, and the bottom rail elsewhere. Both parities occur in each row. This gives $\fac=3R-2$. The four connectors form a further frame disjoint from this packing. They alternate with the four end rungs on a single 8-cycle, with all interior rungs available off the cycle.
+
+For the upper bound mark $e_{00}$, the odd rungs and the rail in row $j\bmod 2$ at gap $j$ of each ladder. We check containment of records from $M$ to $N$. Bipartite balance allows just six connector sets. These consist of the empty and full sets and the four pairs sharing a coordinate. Indeed, opposite corners have the same colour. A pair deletes a whole end in one ladder and both corners of one row in the other. The second ladder then has a unique staggered matching, forced from its remaining corners. Deleting row 1 gives every marked rail, and deleting row 0 gives an empty interior record. All remaining cases give ordinary intervals.
+
+Within an unchanged connector set ordinary tilings agree by the persistent pair and marked rung argument of Lemma~\ref{lem:transfer}. An ordinary record is nonempty since at least two columns remain. A pair fixing coordinate 1 forces itself by two adjacent marked gaps in its staggered strip. A pair with fixed coordinate 0 contains $e_{00}$, so its only other possible successors are the other such pair and the full set. The first would send an ordinary record into an empty staggered record. The second removes the right end of the ordinary ladder, which was present and marked by its last rung or a rail of its last pair. Both are impossible.
+
+From the full set only a pair containing $e_{00}$ could follow, requiring an ordinary record to become empty. From the empty set a pair fixing 0 fails likewise. Every other change removes a present right end. Thus the $3R-1$ marks suffice. We prove the two matching-specific formulas below.
+\end{proof}
+
+\subsection*{Forcing and anti-forcing in the even ladders}
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:double}]
+Take $M$ consisting of all rungs. The $R$ vertex-disjoint alternating squares force $f(G,M)\ge R$. Flipping each of the $2R-2$ squares individually gives disjoint sets of new edges. Replacing the four end rungs by the four connectors gives another disjoint set of new edges. Thus $\af(G,M)\ge 2R-1$.
+
+For an arbitrary matching let $S$ be the complete set just constructed. Both $M\cap S$ and $S\setminus M$ work in their respective directions. Call the internal part of $S$ in a ladder of $2s$ columns its standard marks. There are $3s-1$ of them. An ordinary matching uses exactly $s-v$ standard marks, where $v$ indicates removal of its right end. Indeed, every available odd column gives one marked rung or one marked rail of a horizontal pair. With no connectors, $M$ thus uses $R$ marks and omits $2R-1$, as required.
+
+With two connectors, one strip is staggered. Force it by its first two rails. For anti-forcing, delete the opposite rail at all gaps except 0 and delete rung 2, as in Section~\ref{sec:matching}. This costs $2s-1$. Either operation fixes all connectors. In the other strip, of $2t$ columns, use the standard marks in $M$ for forcing and those outside $M$ for anti-forcing. Fixed ports give uniqueness in both directions by the same containment argument as before. The total costs are at most $2+t\le R$ and $2s-1+2t=2R-1$.
+
+With all four connectors, $M\cap S$ has size $R-1$. For anti-forcing begin with the missed standard marks. Their total is $2R$. In $A$ replace the deletion of the top rail at gap 0 by the bottom rail there, and delete the leftmost rung too. This forces the lower left connector. At the right end, the last rung and the last top rail are both deleted, forcing the upper right connector. These opposite corners imply the full connector set. In $B$ save the two deletions at the extreme gaps. Indeed, with ports fixed neither extreme gap can carry a pair in either strip. All other missed standard marks remain forbidden, giving uniqueness. The cost is $2R+1-2=2R-1$. Both maxima are attained by the original all-rung matching.
+\end{proof}
+
+\subsection*{Location within known constructions}
+We make no claim that these graphs are new. Both arise by the standard $C_4$-expansions of Barnette graphs described by Bekos, Kaufmann and Pfister~\cite[Sec.~2]{BKP}. The seeds $D(1,1)$ and $T(0,0,0)$, used here only to generate graphs, are cubes. In $D$ expand the two rails of a square. In $T$ expand $P_i$ and $C_i$, separated by the left rung of $i$ on the top face of $i+1$. In each case subdivide both edges twice and join corresponding new vertices by two rungs. This increments one parameter and preserves the other connections. The statements of interest concern the exact forcing and packing optima on these subfamilies.
+
+\section{Finite census and verification}\label{sec:census}
+We used \href{https://users.cecs.anu.edu.au/~bdm/plantri/}{\texttt{plantri} 5.5} with flags \texttt{-ba} on 6 through 18 dual vertices. Simple Eulerian spherical triangulations are dual to the cubic bipartite polyhedra here. Mirror embeddings are identified. No face-size filter was imposed. The order counts agree with the program's published tables. We checked 1,611,416 perfect matchings across 2,306 graphs.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+Order & Graphs & $\cf>\cl+\fr$ & $\cf>\fac$ & $\cf>\pa$ & $\cf>F+\Af$\\
+\midrule
+$8$--$22$ &23&0&0&0&0\\
+24&32&1&1&0&0\\
+26&57&0&0&0&0\\
+28&185&4&3&0&0\\
+30&466&9&8&0&0\\
+32&1543&35&34&2&10\\
+\midrule
+Total&2306&49&46&2&10\\
+\bottomrule
+\end{tabular}
+\end{center}
+The order-24 exception is $D(3,3)$, with 226 matchings. The two strict packing gaps both have $(\fac,\pa,\cf)=(18,19,20)$. The first, $T(2,2,2)$, has 876 matchings, twelve squares and six octagons. The other has 868 matchings and face lengths $4^{12},6^2,8^2,10^2$, with exponents denoting multiplicities. These are rows 790 and 1566 in the supplied ordering.
+
+The C++ search enumerates perfect matchings at a first uncovered vertex. It branches on an unhit frame, using disjoint remaining constraints for pruning. Once the facial constraints pass, any violated ordered difference becomes a permanent constraint. Per matching, solving the two directions separately computes $f$ and $\af$. The alternating faces give the Fries objective and an independent-set problem in the dual gives the Clar objective.
+
+An independent Python implementation traces directed triangle orbits and expands a bipartite permanent by subsets. It tests containment of all records with bit sets. Facial frames have a bipartite conflict graph. Indeed, properly three-colour the Eulerian triangulation by propagating across triangles, consistent around each vertex by even degree and globally on the sphere by simple connectivity. Each face splits into two frames according to the adjacent colour. Their conflict graph is the disjoint union of the three two-colour subgraphs. Maximum matching therefore gives a maximum independent set of facial frames by the bipartite matching theorem. Its size equals $\fac$, since a primal edge covers precisely its two corresponding frame vertices and there are no isolated vertices.
+
+For the 55 smallest graphs and all further exceptions to the facial or Clar--Fries equalities, the checker forms every ordered difference, discards strict supersets and recomputes both facial invariants. At a cubic vertex any two incident faces share an edge, so disjointness can also be tested on face-edge masks. Minimal differences are single frames. Replacing any packed frame by a minimal difference it contains preserves disjointness. For each additional packing search an edge is left unused or assigned to exactly one incident candidate. An independent include-or-delete transversal search excludes covers of size 19 on both strict gaps. On every other graph the explicit packing and the checked complete set have equal size.
+
+\subsection*{Dual certificates and scope of verification}
+Let $t_i,b_i$ denote the two long faces of strip $i$. In the dual of $T$, begin with the octahedron with opposite pairs $t_i,b_i$. Subdivide the edge $t_{i+1}b_{i-1}$ by $2p_i$ new vertices and join each to $t_i,b_i$. In $D$ begin with a tetrahedron. Subdivide the edge joining the other strip's long faces by $2s-1$ new vertices and join each to the current pair. Each consecutive pair on the resulting path forms two triangles with the two apices, exactly the two vertices of a column. The two extra triangles in $T$ are the poles.
+
+The proofs of both theorems are independent of the census. Lean 4.36.0 checks the subdivision certificates, orders, face lengths, vertex equations, matching classifications and all extremal formulas in the indexed model. It uses ordered differences, integer multiples of rational weights and explicit face indices. It separately proves reduction to connected alternating components for finite incidence systems. Identifying the dual and primal descriptions, interpreting the certificates topologically, transferring rational bounds to real weights and verifying the census remain outside the machine proof. Minimal orders rely on generation and computation.
+
+\subsection*{Further questions}
+The two examples distinguish two obstructions. A single nonfacial frame suffices to increase the packing in $D(p,q)$. In $\T$ a fractional obstruction survives after one extra frame has been packed. Can the additive gap $\cf-\pa$ be arbitrarily large among cubic bipartite polyhedra? Does an upper bound on face length change the answer? The present three-ladder family has constant gap and includes just one member with all face lengths at most eight.
+
+\subsection*{Declarations}
+\textbf{Funding.} This research received no external funding.\\
+\textbf{Competing interests.} The author declares no competing financial or non-financial interests.\\
+\textbf{AI assistance.} AI-assisted research and programming tools were used during literature screening, exploration, C++/Python verification scripts, Lean~4 formalization, and manuscript drafting. All mathematical proofs, bibliographic entries, computations, and Lean~4 theorems were independently reviewed and verified by the author.\\
+\textbf{Data and code availability.} All source code, generator sources, census data, Lean~4.36.0 formalization, and SHA-256 verification scripts are publicly archived at \url{https://github.com/aaddbda/frame-packing-complete-forcing-lean}.
+
+\begingroup
+\small\raggedright
+\bibliographystyle{plain}
+\bibliography{refs}
+\endgroup
+\end{document}
