@@ -5,6 +5,14 @@ version: 1.0.0
 date-released: 2026-12-26
 license: Apache-2.0
 repository-code: "https://github.com/aaddbda/frame-packing-complete-forcing-lean"
+doi: 10.5281/zenodo.25656931
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25656931"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25656932"
+    description: "Zenodo Version DOI (v1.0.0)"
 authors:
   - family-names: Ke
     given-names: Wangchaohong
